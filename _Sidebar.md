@@ -1,5 +1,4 @@
-hello
-### Courses:
+### [Home](home):
 
 1. [BD6B36TS1 - Testování software](Testovani-Software) (7.30 - 9.00)
 2. [BD6B36SMP - Sběr a modelování požadavků](Sběr-a-modelování-požadavků) (9.15 - 10.45)
