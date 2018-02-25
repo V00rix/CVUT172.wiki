@@ -8,7 +8,11 @@
 ### Hodnoceni
 
 ##### Udělení zápočtu
-zápočet bude udělen za vypracování vzorové písemky, odeslané mailem (ve formátu .pdf, jako soubor s názvem lag_2018_prijmeni_jmeno.pdf) nejpozději <b style="color: #ff5f5f;">24. 5. 2018, ve 14:00</b>. Úlohy odeslané později nebudou uznány. Písemku vypracujte vlastní rukou, do souboru tuto písemku naskenujte nebo ofoťte.
+zápočet bude udělen za vypracování vzorové písemky, odeslané mailem (ve formátu .pdf, jako soubor s názvem 
+````
+lag_2018_prijmeni_jmeno.pdf
+````
+) nejpozději <b style="color: #ff5f5f;">24. 5. 2018, ve 14:00</b>. Úlohy odeslané později nebudou uznány. Písemku vypracujte vlastní rukou, do souboru tuto písemku naskenujte nebo ofoťte.
 
 - [pisemka](ftp://math.feld.cvut.cz/pub/velebil/bd6b01lag/dlag_ukazka_2018.pdf) 
 
