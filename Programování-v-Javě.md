@@ -1,4 +1,4 @@
-# Hodnoceni
+# BD6D36PJV - Programování v Javě
 
 2 domácí úlohy po 10 bodech 20
 referat 10
