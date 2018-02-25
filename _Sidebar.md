@@ -9,4 +9,4 @@
 
 ### Course projects 
 
-- [Theatre Project](https://github.com/V00rix/theater)
+- [Theatre Project](https://github.com/V00rix/theater/wiki)
