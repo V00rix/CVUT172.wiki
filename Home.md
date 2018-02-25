@@ -6,4 +6,6 @@
 4. [BD6D36PJV - Programování v Javě](Programování-v-Javě) (14.30 - 16.00)
 5. [BD6B33DBS - Databázové systémy](Databázové-systémy) (16.15 - 17.45)
 
-### [Theatre Project](https://github.com/V00rix/theater)
+### Course projects 
+
+- [Theatre Project](https://github.com/V00rix/theater)
