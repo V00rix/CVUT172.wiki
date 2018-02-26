@@ -13,3 +13,7 @@
  min 10 DB tabulek
 
  [Ukol 1](https://moodle.fel.cvut.cz/mod/assign/view.php?id=97768)
+ 
+ - [Priklad 1 (Cafeteria Ordering System)](http://www.kiv.zcu.cz/~brada/files/aswi/aswi-proces/cz.zcu.kiv.aswi_plug-in_cz/guidances/examples/resources/COS_vision_and_scope.pdf)
+ 
+ - [Priklad 2 (Flight Simulator)](http://www.kiv.zcu.cz/~brada/files/aswi/aswi-proces/cz.zcu.kiv.aswi_plug-in_cz/guidances/examples/resources/vision--sample-flightsimulator.pdf)
