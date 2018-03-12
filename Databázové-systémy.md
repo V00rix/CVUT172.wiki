@@ -17,7 +17,7 @@ Solutions can only be submitted via <b>[BRUTE](https://cw.felk.cvut.cz/brute/)</
  
 ## Zkouska
 
-Pizemna 
+Pisemna 
 - Max <b style="font-size: 1.3em; color: #e36030">100</b>
 - <b style="font-size: 1.3em; color: #6060f0">A>=90</b>   
 - ustni cast volitelna
@@ -25,3 +25,10 @@ Pizemna
 # Ukoly
 
 1. ER diagram
+
+no weak RELATIONSHIP
+weak ENTTY nechat
+
+relationships bewteen all entities
+
+2. Conceptual...
