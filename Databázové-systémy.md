@@ -1,6 +1,7 @@
 # BD6B36DBS - Databázové systémy
 
 [Current Assignment](http://www.ksi.mff.cuni.cz/~svoboda/courses/172-BD6B36DBS/#assignment-02-RM)
+
 [Webové stránky předmětu](http://www.ksi.mff.cuni.cz/~svoboda/courses/172-BD6B36DBS/) 
 
 ### Hodnoceni
