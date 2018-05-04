@@ -6,6 +6,9 @@ BDM:
  1. Může byt v angličtině
  2. Šipky k textům
  3. Násobnost
+Wireframes:
+ 1. Můžu nechat obrázky z designu
 ____
 * Napsat email s datazy, případně konzultovat
 * Dálší use cases, business procesy atd.
+* Restrukturizovat, začat finální opravy
