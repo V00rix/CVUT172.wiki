@@ -8,6 +8,8 @@ BDM:
  3. Násobnost
 Wireframes:
  1. Můžu nechat obrázky z designu
+Komponenty
+ 0. Vyvtořit
 ____
 * Napsat email s datazy, případně konzultovat
 * Dálší use cases, business procesy atd.
