@@ -1,6 +1,7 @@
 # B6B36SMP - Sběr a modelování požadavků
 [Stranky](https://moodle.fel.cvut.cz/course/view.php?id=2133)
 [Nové stránky](https://moodle.fel.cvut.cz/course/view.php?id=2144)
+[todo](https://github.com/V00rix/CVUT172/wiki/BA:-todo)
 
 
 ### Podmínky zápočtu
