@@ -13,6 +13,7 @@ Wireframes:
  1. Můžu nechat obrázky z designu
 
 Komponenty
+
  0. Vyvtořit
 
 ____
