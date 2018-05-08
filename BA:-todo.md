@@ -12,7 +12,8 @@ BDM:
 Wireframes:
  1. Můžu nechat obrázky z designu
 
-Komponenty
+Komponenty:
+
  0. Vyvtořit
 
 ____
